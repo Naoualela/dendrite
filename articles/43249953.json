@@ -15,37 +15,33 @@
   "revue": "EClinicalMedicine",
   "annee": "2026",
   "source_lue": "résumé PubMed",
-  "titre": "Déficience intellectuelle : des troubles psychiatriques fréquents, mais une fréquence très variable d'une étude à l'autre",
+  "titre": "Troubles psychiatriques et TDI : fréquents, mais les chiffres varient beaucoup",
   "accroche_clair": "Les troubles psychiques sont fréquents chez les personnes avec un trouble du développement intellectuel. Leur fréquence exacte reste difficile à préciser, car les études donnent des chiffres très différents.",
-  "accroche_critique": "Méta-analyse de 86 études observationnelles : prévalence de tout trouble mental de 51,5 % (IC 95 % : 38,2-64,6), mais de 37,0 % dans les échantillons représentatifs en population, avec une hétérogénéité majeure (I² = 100 %).",
+  "accroche_critique": "Prévalence de tout trouble mental : 51,5 % toutes études confondues, 37,0 % dans les échantillons représentatifs en population. Hétérogénéité majeure (I² = 100 %).",
   "type_etude": "Revue systématique et méta-analyse d'études observationnelles",
   "participants": "86 études, 713 672 personnes avec un trouble du développement intellectuel (59,1 % de sexe masculin, âge moyen 33,8 ans)",
   "clair": {
-    "resultat": "Les chercheurs ont rassemblé 86 études sur les personnes avec un trouble du développement intellectuel (TDI). Tous types d'études confondus, 51,5 % des personnes avaient au moins un trouble psychiatrique. Ce chiffre était de 37,0 % dans les études les plus représentatives de l'ensemble de la population. Il était plus élevé chez les personnes suivies en consultation ou à l'hôpital. Les troubles les plus fréquents comprenaient l'autisme, les troubles de l'humeur (comme la dépression), le trouble du déficit de l'attention avec ou sans hyperactivité (TDAH), les troubles anxieux et les troubles proches de la schizophrénie.",
+    "resultat": "Les chercheurs ont rassemblé 86 études sur des personnes avec un trouble du développement intellectuel (TDI). Dans les études les plus représentatives de la population, 37,0 % des personnes avaient au moins un trouble mental associé. Parmi les plus fréquents figurent les troubles de l'humeur, l'anxiété et les troubles proches de la schizophrénie. L'étude range aussi parmi eux l'autisme et le TDAH, qui sont des troubles du neurodéveloppement et non des maladies psychiatriques.",
     "concretement": "Ce travail confirme que la santé psychique des personnes avec un TDI mérite de l'attention. Il ne permet pas de dire quel est le risque pour une personne en particulier. Il ne teste aucun traitement ni aucun accompagnement.",
     "prudence": "Les résultats varient énormément d'une étude à l'autre. Les chiffres regroupés sont donc des repères très incertains."
   },
   "critique": {
     "question": "Quelle est la prévalence des comorbidités psychiatriques chez les personnes avec un TDI ?",
-    "methode": "Revue systématique avec recherche dans MEDLINE, Embase et PsycINFO depuis leur création jusqu'au 13 août 2026. Inclusion d'études observationnelles rapportant une prévalence. Regroupement par modèles linéaires mixtes généralisés à effets aléatoires, avec intervalles de confiance (IC) et de prédiction (IP) à 95 %. Hétérogénéité évaluée par l'I² et les IP, explorée par analyses en sous-groupes et méta-régression. Effets de petites études évalués par méta-régression sur la taille d'échantillon et test de Peters. Risques relatifs (RR) par rapport à la population générale regroupés lorsqu'ils étaient disponibles. Protocole enregistré sur OSF.",
-    "resultats": "86 études incluses (713 672 personnes). Tout trouble mental (35 études) : prévalence de 51,5 % (IC 95 % : 38,2-64,6), I² = 100 %, IP 95 % : 3,7-96,7. Échantillons représentatifs en population (7 études) : 37,0 % (IC 95 % : 16,8-63,0). Échantillons ambulatoires (6 études) : 55,6 % (IC 95 % : 34,4-74,9). Un échantillon hospitalisé : 83,3 %. Risque de tout trouble mental plus élevé qu'en population générale (RR 1,99 ; IC 95 % : 1,97-2,00 ; 1 seule étude). Aucune différence selon la sévérité du TDI n'a été démontrée. Troubles les plus prévalents : trouble du spectre de l'autisme 15,6 %, troubles de l'humeur 11,2 %, TDAH 9,9 %, troubles anxieux 9,3 %, troubles du spectre de la schizophrénie 9,0 %. I² d'au moins 81 % pour tous les critères sauf un. Effets de petites études suggérés pour trois critères.",
+    "methode": "Revue systématique dans MEDLINE, Embase et PsycINFO jusqu'au 13 août 2026, protocole enregistré sur OSF. Études observationnelles rapportant une prévalence, regroupées par modèles à effets aléatoires. Analyses en sous-groupes et méta-régression pour explorer l'hétérogénéité.",
+    "resultats": "Tout trouble mental : 51,5 % (IC 95 % : 38,2 à 64,6), avec un intervalle de prédiction de 3,7 à 96,7 %. Dans les sept études représentatives en population : 37,0 % (IC 95 % : 16,8 à 63,0). Aucune différence démontrée selon la sévérité du TDI. L'autisme (15,6 %) et le TDAH (9,9 %) figurent parmi les diagnostics les plus fréquents de cette étude, alors qu'ils relèvent du neurodéveloppement.",
     "points_forts": [
-      "Recherche dans trois bases de données depuis leur création",
-      "Effectif cumulé important : 86 études et 713 672 personnes",
-      "Protocole enregistré sur OSF",
-      "Intervalles de prédiction rapportés en plus des intervalles de confiance",
-      "Présentation des prévalences selon le type d'échantillon"
+      "Protocole enregistré et recherche dans trois bases",
+      "Effectif cumulé important : 713 672 personnes",
+      "Intervalles de prédiction rapportés, prévalences présentées par type d'échantillon"
     ],
     "limites": [
-      "Signalé par les auteurs : estimations très variables, reflétant probablement des différences de populations et de modes de repérage des troubles",
-      "Signalé par les auteurs : besoin de grandes études en population utilisant une évaluation diagnostique standardisée",
-      "Hétérogénéité très élevée (I² = 100 % pour tout trouble mental) et intervalle de prédiction de 3,7 à 96,7 %, ce qui limite l'interprétation d'une prévalence unique",
+      "Hétérogénéité extrême (I² = 100 %) : une prévalence unique a peu de sens",
+      "Le résumé ne précise pas si l'autisme et le TDAH sont comptés dans « tout trouble mental » : à vérifier dans l'article avant de citer le chiffre global",
+      "Comparaison à la population générale fondée sur une seule étude",
       "Effets de petites études suggérés pour trois critères, que le résumé ne nomme pas",
-      "Comparaison à la population générale reposant sur une seule étude pour tout trouble mental",
-      "Devis : synthèse de données observationnelles de prévalence, qui ne permet pas de conclure sur des causes",
-      "Le résumé ne précise pas l'évaluation du risque de biais des études, les outils diagnostiques utilisés, les pays concernés ni les résultats détaillés des méta-régressions"
+      "Le résumé ne précise ni le risque de biais des études ni les outils diagnostiques utilisés"
     ],
-    "pratique": "Ces données soutiennent une vigilance à l'égard des troubles psychiatriques associés chez les personnes avec un TDI. La prévalence à retenir dépend fortement du contexte : les chiffres issus d'échantillons cliniques ne sont pas transposables à l'ensemble de la population concernée. Le résumé n'évalue aucune stratégie de dépistage ou de prise en charge."
+    "pratique": "Rechercher activement les troubles psychiatriques associés chez les personnes avec un TDI. Les chiffres issus d'échantillons cliniques ne se transposent pas à l'ensemble de la population concernée."
   },
   "conflits": "Plusieurs auteurs déclarent des liens avec l'industrie pharmaceutique (honoraires, activités de conseil, subventions, redevances, actions ou prise en charge de déplacements selon les cas). Trois auteurs (AMLK, LST, AKN) ne déclarent aucun conflit d'intérêts. Financements indiqués : National Institute for Health and Care Research, Independent Research Fund Denmark, Fondation Lundbeck, University of Southern Denmark et Université d'Ottawa.",
   "effets": null

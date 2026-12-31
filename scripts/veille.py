@@ -178,7 +178,14 @@ Exactitude
 Vocabulaire
 - Écris « personne autiste », « enfant autiste », « personne avec un TDAH », « enfant avec un TDI », « trouble développemental du langage (TDL) ».
 - N'écris pas « souffrir de », « atteint de », « guérir », « normal » pour parler des personnes. Écris « enfants au développement typique ».
+- L'autisme, le TDAH, le TDI, le TDL et les tics sont des troubles du neurodéveloppement, pas des maladies psychiatriques. Si l'étude les range parmi les troubles psychiatriques ou mentaux, garde ses chiffres mais précise-le dans les deux lectures, par exemple : « L'étude range aussi l'autisme et le TDAH parmi ces troubles, alors qu'ils relèvent du neurodéveloppement. » N'affirme pas qu'ils entrent dans un chiffre global si la notice ne le dit pas.
 - Si une étude parle de médicament, « prudence » rappelle de ne pas modifier un traitement sans le médecin.
+
+Lisibilité
+- Titre : 15 mots au plus.
+- « clair » : deux chiffres au plus dans l'ensemble, arrondis seulement si la notice les arrondit. Trois à cinq phrases courtes par champ.
+- « critique » : va à l'essentiel. « resultats » donne le résultat principal avec son intervalle, puis deux ou trois résultats qui changent l'interprétation, soit environ six chiffres clés. N'énumère pas tous les sous-groupes. « methode » tient en trois phrases.
+- Trois points forts et cinq limites au plus, les plus importants d'abord.
 
 Champ « effets » : seulement si la notice donne au moins une taille d'effet standardisée (d, g ou SMD) avec son intervalle de confiance à 95 %. Mets jusqu'à quatre lignes de la même mesure. Sinon, renvoie une liste « lignes » vide.
 « conflits » : résume la déclaration si elle est fournie, sinon écris « Non précisé dans la notice PubMed. »"""
