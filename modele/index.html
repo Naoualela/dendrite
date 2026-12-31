@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-page="{{PAGE}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{NOM}}</title>
+{{BASE}}<title>{{TITRE_PAGE}}</title>
 <meta name="description" content="{{DESCRIPTION}}">
+{{REFERENCEMENT}}
 <link rel="alternate" type="application/rss+xml" title="{{NOM}}" href="feed.xml">
 <style>
 @font-face{font-family:Gabarito;src:url(fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
@@ -85,7 +86,7 @@ button,input{font:inherit;color:inherit}
 
 <style>
 .article{padding-block:34px 60px}
-.article h2{font-size:clamp(32px,4.8vw,52px);max-width:19em}
+.article h2,.article h1{font-size:clamp(32px,4.8vw,52px);max-width:19em}
 .retour{display:inline-flex;min-height:44px;align-items:center}
 .avis{margin:22px 0 0;padding:12px 16px;background:var(--pale);border-radius:8px;font-size:16px;max-width:760px}
 .corps{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;margin-top:34px;align-items:start}
@@ -186,7 +187,7 @@ function voirArticle(a){
   <dl class="reperes"><dt>Type d'étude</dt><dd>${e(a.type_etude)}</dd><dt>Participants</dt><dd>${e(a.participants)}</dd><dt>Conflits d'intérêts</dt><dd>${e(a.conflits)}</dd><dt>Publication</dt><dd>${e(a.auteurs)} <i lang="en">${e(a.titre_original)}</i>. ${e(a.revue)}, ${e(a.annee)}.</dd><dt>Vérifier à la source</dt><dd><a href="${e(lien(a))}">${a.pmid?'Voir sur PubMed':'Lire l\'article'}</a></dd></dl></div>`;
 }
 function vue(haut){
-  const h=location.hash.slice(1),a=h.startsWith('a-')&&articles.find(x=>'a-'+x.id===h),t=themes.some(x=>x.id===h)?h:'';
+  const h=location.hash.slice(1)||document.documentElement.dataset.page,a=h.startsWith('a-')&&articles.find(x=>'a-'+x.id===h),t=themes.some(x=>x.id===h)?h:'';
   $('article').hidden=!a;$('p-methode').hidden=h!=='methode';const moi=h==='cabinet'&&$('p-cabinet');if($('p-cabinet'))$('p-cabinet').hidden=!moi;$('liste').hidden=!!a||!!moi||h==='methode';
   $('tete').classList.toggle('petit',!!h&&h!=='accueil');
   $('themes').innerHTML=[{id:'accueil',nom:'Tout'},...themes].map(x=>`<a href="#${x.id}"${(x.id===t||(x.id==='accueil'&&!t&&!a&&!moi&&h!=='methode'))?' aria-current="page"':''}>${e(x.nom)}</a>`).join('');
