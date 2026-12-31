@@ -63,7 +63,7 @@
       }
     ]
   },
-  "statut": "en_attente",
+  "statut": "non_relu",
   "note_relecteur": "",
   "relu_le": "",
   "publie_le": "2026-12-30",
