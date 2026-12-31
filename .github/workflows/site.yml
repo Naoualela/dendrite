@@ -1,0 +1,96 @@
+name: Site
+on:
+  schedule:
+    - cron: "17 4 * * 1-5" # du lundi au vendredi, vers 6 h en France l'été, 5 h l'hiver
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Que faire ?"
+        type: choice
+        default: "Chercher de nouvelles études"
+        options:
+          - "Chercher de nouvelles études"
+          - "Marquer comme relu"
+          - "Retirer du site"
+          - "Remettre en non relu"
+      trouble:
+        description: "Pour une recherche : quel trouble ?"
+        type: choice
+        default: "Celui du jour"
+        options:
+          - "Celui du jour"
+          - "Autisme"
+          - "TDAH"
+          - "Langage"
+          - "Développement intellectuel"
+          - "Tics et Tourette"
+      article:
+        description: "Numéro de l'article (pour une relecture)"
+        required: false
+      note:
+        description: "Note du relecteur, visible sur le site (facultatif)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Chercher et rédiger
+        if: github.event_name == 'schedule' || inputs.action == 'Chercher de nouvelles études'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          TROUBLE: ${{ inputs.trouble }}
+        run: |
+          pip install --quiet "anthropic>=2.25,<3"
+          python scripts/veille.py
+
+      - name: Enregistrer la relecture
+        if: github.event_name == 'workflow_dispatch' && inputs.action != 'Chercher de nouvelles études'
+        env:
+          ACTION: ${{ inputs.action }}
+          ARTICLE: ${{ inputs.article }}
+          NOTE: ${{ inputs.note }}
+        run: python scripts/relire.py
+
+      - name: Garder les changements
+        run: |
+          git config user.name "robot-du-site"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A articles
+          if [ -f deja_vus.json ]; then git add deja_vus.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Mise à jour des articles"
+            git push
+          fi
+
+      - name: Construire le site
+        run: python scripts/construire.py
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: publication
+        uses: actions/deploy-pages@v5
