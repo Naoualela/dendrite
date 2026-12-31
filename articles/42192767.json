@@ -15,21 +15,21 @@
   "accroche_clair": "Suivre une thérapie des tics par écran interposé réduit les tics dans des proportions proches des séances en face-à-face. Les études restent petites.",
   "accroche_critique": "En visioconférence, baisses au YGTSS proches du présentiel, sur de petits effectifs. Pour les programmes en ligne, les résultats face à la psychoéducation divergent.",
   "clair": {
-    "resultat": "Il existe des thérapies qui apprennent à repérer et à contrôler les tics. Plusieurs études les ont proposées par visioconférence, sur internet ou avec une application. Dans l'ensemble, les tics diminuent, et la visioconférence fait à peu près aussi bien que les séances sur place.",
+    "resultat": "Il existe des thérapies qui apprennent à repérer et à contrôler les tics. Plusieurs études les ont proposées par visioconférence, sur internet ou avec une application. Dans l'ensemble, les tics diminuent. En visioconférence, la baisse est du même ordre que lors des séances sur place.",
     "concretement": "Quand aucun thérapeute formé n'exerce près de chez soi, une prise en charge à distance est une option à discuter avec le professionnel qui suit la personne.",
-    "prudence": "Beaucoup de ces études comptent peu de participants, et le suivi est souvent court. On a moins de données chez l'adulte."
+    "prudence": "Les essais qui comparent directement la visioconférence et le cabinet sont petits, et le suivi est souvent court. Ne pas trouver de différence ne prouve pas que les deux se valent. On a moins de données chez l'adulte."
   },
   "critique": {
     "question": "Que sait-on de l'efficacité et de la faisabilité de la thérapie comportementale des tics délivrée par des moyens numériques ?",
     "methode": "Revue narrative selon SANRA, trois bases interrogées jusqu'en mars 2026. Pas d'évaluation formelle du risque de biais ni de synthèse quantitative.",
-    "resultats": "Visioconférence : 11,4 points de baisse au YGTSS contre 12,05 en présentiel chez 40 enfants (Prato, 2022). En ligne : 4,5 contre 1,6 pour la psychoéducation chez 224 participants (ORBIT, 2021), mais 6,08 contre 5,29 sans différence significative dans un essai de 221 participants (Andrén, 2022).",
+    "resultats": "Visioconférence : 11,4 points de baisse au YGTSS contre 12,05 en présentiel dans un essai randomisé de 40 jeunes (Prato, 2022). Résultat similaire dans une étude non randomisée de 116 jeunes (Soerensen, 2023). En ligne : 4,5 contre 1,6 pour la psychoéducation chez 224 participants (ORBIT), mais 6,08 contre 5,29 sans différence significative dans un essai de 221 participants (Andrén, 2022). Chez 161 adultes, le critère principal est manqué de peu (Haas, 2022).",
     "points_forts": [
       "Couvre visioconférence, internet et application",
       "Rapporte aussi les essais non concluants"
     ],
     "limites": [
       "Une revue narrative n'est pas une revue systématique : sélection et pondération des études peu contrôlables",
-      "Absence de différence significative ne veut pas dire équivalence",
+      "Trois petits essais randomisés seulement comparent visioconférence et présentiel. L'absence de différence significative ne vaut pas équivalence",
       "Traitements médicamenteux associés fréquents, aveugle limité",
       "Aucune comparaison directe entre CBIT, ERP et HRT en version numérique"
     ],

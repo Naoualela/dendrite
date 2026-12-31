@@ -11,28 +11,30 @@
   "annee": "2026",
   "type_etude": "Méta-analyse d'essais randomisés",
   "participants": "1 655 enfants et jeunes autistes de 0 à 18 ans, 25 essais",
-  "titre": "Autorégulation chez l'enfant autiste : des progrès nets, mais moins loin de la cible",
-  "accroche_clair": "Aider un enfant autiste à gérer ses émotions ou son attention donne des résultats. Au quotidien, ils se voient surtout sur ce qui a été travaillé.",
-  "accroche_critique": "Effet moyen sur l'autorégulation (g = 0,605). Le transfert vers des compétences non ciblées est trois fois plus faible que l'effet direct.",
+  "titre": "Autorégulation chez l'enfant autiste : on progresse surtout sur ce que l'on travaille",
+  "accroche_clair": "Les accompagnements qui aident un enfant autiste à gérer ses émotions ou son attention sont utiles en moyenne. Au quotidien, les progrès se voient surtout sur ce qui a été travaillé.",
+  "accroche_critique": "Effet moyen sur l'autorégulation (g = 0,605). Le gain fonctionnel atteint 0,761 sur les compétences ciblées, contre 0,250 au-delà. Aucun essai n'est à faible risque de biais.",
   "clair": {
-    "resultat": "Les chercheurs ont réuni 25 essais qui testaient des accompagnements sans médicament. En moyenne, les enfants accompagnés régulent mieux leurs émotions, leur attention ou leur comportement que ceux des groupes de comparaison. Leur vie de tous les jours s'améliore aussi.",
-    "concretement": "Le bénéfice est plus grand quand on mesure exactement ce qui a été travaillé. Si l'objectif est que l'enfant joue mieux avec les autres, il vaut donc mieux travailler cette situation directement, plutôt que d'attendre qu'un progrès général s'y transfère.",
-    "prudence": "Il s'agit d'une moyenne. D'un programme et d'un contexte à l'autre, l'effet sur la vie quotidienne varie beaucoup et peut être nul."
+    "resultat": "Les chercheurs ont réuni 25 essais d'accompagnements sans médicament : groupes d'habiletés sociales, programmes sur les émotions, activité physique, programmes avec les parents. En moyenne, les enfants accompagnés régulent mieux leurs émotions, leur attention ou leur comportement que les autres. Leur vie de tous les jours s'améliore aussi.",
+    "concretement": "Le bénéfice est plus grand sur ce qui a été directement travaillé. Cela invite à choisir un objectif précis de la vie quotidienne et à le travailler pour lui-même, plutôt que d'attendre qu'un progrès général s'y transfère.",
+    "prudence": "Il s'agit d'une moyenne : selon le programme, l'effet sur le quotidien peut être nul. Beaucoup d'essais ne concernaient que des enfants sans déficience intellectuelle. Ces résultats ne valent donc pas forcément pour tous les enfants autistes."
   },
   "critique": {
     "question": "Les interventions non pharmacologiques ciblant l'autorégulation améliorent-elles l'autorégulation et le fonctionnement des enfants et jeunes autistes ?",
     "methode": "Recherche dans cinq bases jusqu'en mai 2026, risque de biais coté avec RoB 2, modèles à effets aléatoires. Les résultats fonctionnels sont séparés en directement ciblés et distaux.",
-    "resultats": "Autorégulation : g = 0,605. Fonctionnement : g = 0,527, avec 0,761 pour les résultats ciblés et 0,250 pour les résultats distaux. Face à un comparateur actif, cet écart n'est plus significatif (p = 0,052).",
+    "resultats": "Autorégulation : g = 0,605. Fonctionnement : g = 0,527, avec 0,761 pour les résultats ciblés et 0,250 pour les résultats distaux. Si l'on ne garde que les essais à comparateur actif, l'écart entre ciblé et distal n'est plus significatif (p = 0,052). Cette analyse est exploratoire.",
     "points_forts": [
       "Essais randomisés uniquement",
       "Intervalles de prédiction rapportés, ce qui reste rare",
       "Distinction entre effets ciblés et effets distaux"
     ],
     "limites": [
+      "Aucun essai à faible risque de biais global, six à haut risque",
+      "De nombreux essais comparent à une liste d'attente, ce qui tend à gonfler l'effet",
+      "Les parents sont les évaluateurs les plus fréquents, et ils savent en général si l'enfant a été accompagné",
+      "Plusieurs essais exigeaient un QI supérieur à 70 : généralisation limitée en cas de TDI associé",
       "L'intervalle de prédiction du fonctionnement va de −0,158 à 1,212 : un nouvel essai pourrait ne montrer aucun effet",
-      "Après correction des petites études, l'effet sur le fonctionnement descend à 0,357",
-      "Aucune cotation GRADE de la certitude",
-      "Embase, Scopus et Web of Science non consultés, articles en anglais seulement"
+      "Après correction des petites études, l'effet sur le fonctionnement descend à 0,357. Pas de cotation GRADE"
     ],
     "pratique": "Fixer des objectifs fonctionnels explicites et les mesurer directement. Un progrès à un questionnaire d'autorégulation ne garantit pas un gain de participation à l'école ou à la maison."
   },
