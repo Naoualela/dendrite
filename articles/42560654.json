@@ -1,0 +1,71 @@
+{
+  "id": "42560654",
+  "pmid": "42560654",
+  "doi": "10.1093/chidev/aacag141",
+  "themes": [
+    "langage"
+  ],
+  "titre_original": "Emotion regulation in children and adolescents with developmental language disorder: A systematic review and meta-analysis",
+  "auteurs": "Mateus-Moreno A, Guirado-Moreno JL, López-Penadés R, et al.",
+  "revue": "Child Development",
+  "annee": "2026",
+  "type_etude": "Méta-analyse d'études comparatives",
+  "participants": "1 616 jeunes avec TDL de 5 à 16 ans, 16 échantillons",
+  "titre": "Trouble du langage : réguler ses émotions est aussi plus difficile, surtout vu de l'école",
+  "accroche_clair": "Les enfants qui ont un trouble du langage gèrent plus difficilement leurs émotions. Les enseignants le remarquent bien plus que les parents.",
+  "accroche_critique": "Effet global moyen (g = 0,563), ramené à 0,317 sans les études d'un même laboratoire. L'informant change tout : 1,276 pour les enseignants, non significatif pour les parents.",
+  "clair": {
+    "resultat": "En moyenne, les enfants et adolescents avec un trouble développemental du langage ont plus de difficultés que les autres à calmer ou à ajuster leurs émotions.",
+    "concretement": "Les enseignants signalent des difficultés marquées, les parents beaucoup moins. Comparer les deux points de vue est utile : l'école demande beaucoup de langage, et l'enfant peut y être plus en difficulté qu'à la maison. C'est une piste, l'étude ne la démontre pas.",
+    "prudence": "La plupart des études regroupées ont des faiblesses. L'écart réel est sans doute plus petit que la moyenne annoncée. Et cela ne veut pas dire que chaque enfant avec un trouble du langage a ce problème."
+  },
+  "critique": {
+    "question": "Les jeunes avec TDL présentent-ils davantage de difficultés de régulation émotionnelle que leurs pairs, et selon quels modérateurs ?",
+    "methode": "Revue systématique et méta-analyse, risque de biais coté avec ROBINS-E, modérateurs testés : informant, type de stratégie, âge, année, risque de biais.",
+    "resultats": "g global = 0,563. Stratégies inadaptées : 0,412. Stratégies adaptées : 0,789, mais non significatif sans le laboratoire dominant. Enseignants : 1,276. Parents (0,361) et autoévaluations (0,204) : non significatifs.",
+    "points_forts": [
+      "Analyse de sensibilité qui retire les études d'une même équipe",
+      "Informant traité comme modérateur",
+      "Les auteurs signalent eux-mêmes une surestimation possible"
+    ],
+    "limites": [
+      "Hétérogénéité très forte (I² = 92 %)",
+      "Huit études à haut risque de biais, une seule à faible risque",
+      "Les effets sont plus grands dans les études les plus biaisées",
+      "Données d'association : aucun sens de causalité démontré"
+    ],
+    "pratique": "Explorer la régulation émotionnelle dans un bilan de TDL, avec au moins deux informants. À l'inverse, penser au langage devant des difficultés émotionnelles repérées surtout en classe."
+  },
+  "conflits": "Aucun conflit déclaré.",
+  "effets": {
+    "mesure": "g de Hedges",
+    "nul": 0,
+    "lecture": "À droite de zéro : davantage de difficultés chez les jeunes avec TDL.",
+    "lignes": [
+      {
+        "nom": "Effet global",
+        "valeur": 0.563,
+        "bas": 0.245,
+        "haut": 0.881
+      },
+      {
+        "nom": "Sans le laboratoire dominant",
+        "valeur": 0.317,
+        "bas": 0.046,
+        "haut": 0.588
+      },
+      {
+        "nom": "Vu par les enseignants",
+        "valeur": 1.276,
+        "bas": 0.709,
+        "haut": 1.844
+      }
+    ]
+  },
+  "statut": "non_relu",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2026-12-30",
+  "source_lue": "article en accès libre, lecture automatique partielle",
+  "ordre": 4
+}

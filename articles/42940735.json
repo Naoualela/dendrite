@@ -1,0 +1,65 @@
+{
+  "id": "42940735",
+  "pmid": "42940735",
+  "doi": "10.3390/children13101415",
+  "themes": [
+    "tsa"
+  ],
+  "titre_original": "From Self-Regulation to Function: A Systematic Review and Meta-Analysis of Randomised Controlled Trials in Autistic Children and Young People",
+  "auteurs": "So J, Chen YR, Wilkes-Gillan S, et al.",
+  "revue": "Children (Basel)",
+  "annee": "2026",
+  "type_etude": "Méta-analyse d'essais randomisés",
+  "participants": "1 655 enfants et jeunes autistes de 0 à 18 ans, 25 essais",
+  "titre": "Autorégulation chez l'enfant autiste : des progrès nets, mais moins loin de la cible",
+  "accroche_clair": "Aider un enfant autiste à gérer ses émotions ou son attention donne des résultats. Au quotidien, ils se voient surtout sur ce qui a été travaillé.",
+  "accroche_critique": "Effet moyen sur l'autorégulation (g = 0,605). Le transfert vers des compétences non ciblées est trois fois plus faible que l'effet direct.",
+  "clair": {
+    "resultat": "Les chercheurs ont réuni 25 essais qui testaient des accompagnements sans médicament. En moyenne, les enfants accompagnés régulent mieux leurs émotions, leur attention ou leur comportement que ceux des groupes de comparaison. Leur vie de tous les jours s'améliore aussi.",
+    "concretement": "Le bénéfice est plus grand quand on mesure exactement ce qui a été travaillé. Si l'objectif est que l'enfant joue mieux avec les autres, il vaut donc mieux travailler cette situation directement, plutôt que d'attendre qu'un progrès général s'y transfère.",
+    "prudence": "Il s'agit d'une moyenne. D'un programme et d'un contexte à l'autre, l'effet sur la vie quotidienne varie beaucoup et peut être nul."
+  },
+  "critique": {
+    "question": "Les interventions non pharmacologiques ciblant l'autorégulation améliorent-elles l'autorégulation et le fonctionnement des enfants et jeunes autistes ?",
+    "methode": "Recherche dans cinq bases jusqu'en mai 2026, risque de biais coté avec RoB 2, modèles à effets aléatoires. Les résultats fonctionnels sont séparés en directement ciblés et distaux.",
+    "resultats": "Autorégulation : g = 0,605. Fonctionnement : g = 0,527, avec 0,761 pour les résultats ciblés et 0,250 pour les résultats distaux. Face à un comparateur actif, cet écart n'est plus significatif (p = 0,052).",
+    "points_forts": [
+      "Essais randomisés uniquement",
+      "Intervalles de prédiction rapportés, ce qui reste rare",
+      "Distinction entre effets ciblés et effets distaux"
+    ],
+    "limites": [
+      "L'intervalle de prédiction du fonctionnement va de −0,158 à 1,212 : un nouvel essai pourrait ne montrer aucun effet",
+      "Après correction des petites études, l'effet sur le fonctionnement descend à 0,357",
+      "Aucune cotation GRADE de la certitude",
+      "Embase, Scopus et Web of Science non consultés, articles en anglais seulement"
+    ],
+    "pratique": "Fixer des objectifs fonctionnels explicites et les mesurer directement. Un progrès à un questionnaire d'autorégulation ne garantit pas un gain de participation à l'école ou à la maison."
+  },
+  "conflits": "Aucun conflit déclaré, aucun financement externe.",
+  "effets": {
+    "mesure": "g de Hedges",
+    "nul": 0,
+    "lecture": "À droite de zéro : avantage pour le groupe accompagné.",
+    "lignes": [
+      {
+        "nom": "Autorégulation",
+        "valeur": 0.605,
+        "bas": 0.454,
+        "haut": 0.756
+      },
+      {
+        "nom": "Fonctionnement",
+        "valeur": 0.527,
+        "bas": 0.356,
+        "haut": 0.698
+      }
+    ]
+  },
+  "statut": "non_relu",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2026-12-30",
+  "source_lue": "article en accès libre, lecture automatique partielle",
+  "ordre": 5
+}

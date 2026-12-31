@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{NOM}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="alternate" type="application/rss+xml" title="{{NOM}}" href="feed.xml">
+<style>
+@font-face{font-family:Gabarito;src:url(fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Atkinson;src:url(fonts/atkinson-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--fond:light-dark(#fff,#1b0a2b);--encre:light-dark(#2c0f45,#f6efff);--doux:light-dark(#66527a,#c4b2d8);--champ:light-dark(#ffcb2e,#3a1560);--surchamp:light-dark(#2c0f45,#ffcb2e);--trait:light-dark(#dcd2e6,#4c2b6b);--vif:light-dark(#c4134f,#ff86ad);--pale:light-dark(#f4effa,#28113d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.6 Atkinson,Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Verdana,sans-serif;line-height:1.1;margin:0;text-wrap:balance;font-weight:700}
+p{margin:0}a{color:inherit;text-underline-offset:3px}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--vif);outline-offset:2px}
+.large{max-width:1160px;margin:auto;padding-inline:20px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.tete{background:var(--champ);color:var(--surchamp);overflow:clip}
+.tete .large{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);align-items:end;gap:20px}
+.tete a{text-decoration:none}
+.mots{padding-block:44px 34px}
+.nom{font:800 clamp(56px,10vw,118px)/.9 Gabarito,Verdana,sans-serif;letter-spacing:-.03em}
+.slogan{font:600 clamp(20px,2.4vw,27px)/1.25 Gabarito,Verdana,sans-serif;margin-top:16px;max-width:22em}
+.arbre{width:100%;max-height:360px;display:block;margin-bottom:-26px;fill:currentColor}
+.arbre .bouts{fill:var(--vif)}
+.petit .mots{padding-block:18px}.petit .nom{font-size:36px}.petit .slogan,.petit .arbre{display:none}
+.tete .moi{position:absolute;right:20px;top:12px;min-height:44px;padding:0 16px;display:flex;align-items:center;font-weight:700;background:var(--surchamp);color:var(--champ);border-radius:99px}
+@media(max-width:640px){.tete .large{grid-template-columns:1fr;gap:0}.mots{padding-block:28px 0}.arbre{max-height:210px;margin-bottom:-14px}.petit .mots{padding-block:14px}}
+</style>
+<header class="tete" id="tete"><div class="large">
+<div class="mots"><a href="#accueil"><h1 class="nom">{{NOM}}</h1></a><p class="slogan">{{SLOGAN}}</p></div>
+{{ARBRE}}
+{{LIEN_PRATICIEN}}
+</div></header>
+
+<style>
+.barre{border-bottom:1px solid var(--trait);background:var(--fond);position:sticky;top:0;z-index:2}
+.barre .large{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding-block:10px}
+.mode{display:flex;border:2px solid var(--encre);border-radius:99px;padding:3px}
+.mode button{border:0;background:none;border-radius:99px;min-height:42px;padding:0 18px;cursor:pointer;font-weight:700}
+.mode button[aria-pressed=true]{background:var(--encre);color:var(--fond)}
+.themes{display:flex;overflow-x:auto;gap:22px;scrollbar-width:none}
+.themes a{flex:none;text-decoration:none;min-height:44px;display:flex;align-items:center;border-bottom:4px solid transparent}
+.themes a[aria-current]{border-color:var(--vif);font-weight:700}
+.outils{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-block:26px 6px}
+.outils input[type=search]{flex:1 1 240px;max-width:420px;min-height:46px;border:1px solid var(--doux);border-radius:8px;background:var(--fond);padding:0 14px}
+.outils label{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer}
+.outils input[type=checkbox]{width:20px;height:20px;accent-color:var(--vif)}
+@media(max-width:640px){.mode{width:100%}.mode button{flex:1;padding:0 8px}.barre{position:static}}
+</style>
+<nav class="barre" aria-label="Rubriques et niveau de lecture"><div class="large">
+<div class="themes" id="themes"></div>
+<div class="mode" role="group" aria-label="Niveau de lecture"><button data-m="clair" aria-pressed="true">En clair</button><button data-m="critique" aria-pressed="false">Lecture critique</button></div>
+</div></nav>
+
+<style>
+.fiche{display:grid;grid-template-columns:210px minmax(0,1fr);gap:8px 40px;padding-block:32px;border-bottom:1px solid var(--trait)}
+.fiche h2{font-size:clamp(24px,2.7vw,31px)}
+.fiche h2 a{text-decoration:none}.fiche h2 a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.fiche p.acc{margin-top:12px;max-width:62ch}
+.fiche:first-child h2{font-size:clamp(30px,4.4vw,48px)}.fiche:first-child p.acc{font-size:20px}
+.cote{font-size:15px;color:var(--doux);line-height:1.45}
+.cote b{display:block;color:var(--vif);font-size:17px}
+.etat{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;border-radius:5px;padding:3px 9px;background:var(--pale);color:var(--encre)}
+.etat.relu{background:var(--encre);color:var(--fond)}
+.vide{padding-block:50px}
+@media(max-width:700px){.fiche{grid-template-columns:1fr;gap:10px}}
+</style>
+<main>
+<section class="large" id="liste">
+<div class="outils"><input type="search" id="recherche" placeholder="Chercher un mot : école, émotions…" aria-label="Chercher dans les articles"><label><input type="checkbox" id="relus"> Seulement les articles relus</label></div>
+<div id="fiches"></div>
+{{BANDEAU}}
+</section>
+
+<style>
+.article{padding-block:34px 60px}
+.article h2{font-size:clamp(32px,4.8vw,52px);max-width:19em}
+.retour{display:inline-flex;min-height:44px;align-items:center}
+.avis{margin:22px 0 0;padding:12px 16px;background:var(--pale);border-radius:8px;font-size:16px;max-width:760px}
+.corps{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;margin-top:34px;align-items:start}
+.corps h3{font-size:24px;margin:32px 0 8px}.corps h3:first-child{margin-top:0}
+.corps .txt{max-width:66ch}.corps ul{margin:0;padding-left:1.2em}.corps li{margin-bottom:6px}
+.clair .txt{font-size:19px}
+.reperes{font-size:16px;line-height:1.45;border-top:5px solid var(--vif);padding-top:14px}
+.reperes dt{color:var(--doux);font-size:15px}.reperes dd{margin:0 0 14px}
+.prudence{background:var(--champ);color:light-dark(#2c0f45,#fff);padding:20px 22px;border-radius:8px;margin-top:32px}
+.foret{margin-top:12px}.ligne{display:grid;grid-template-columns:190px minmax(0,1fr) 170px;gap:14px;align-items:center;min-height:44px;font-size:16px}
+.axe{position:relative;height:44px}
+.axe i{position:absolute;top:0;bottom:0;width:2px;background:var(--doux)}
+.axe s{position:absolute;top:20px;height:4px;background:var(--encre)}
+.axe b{position:absolute;top:14px;width:16px;height:16px;margin-left:-8px;background:var(--vif);border-radius:3px}
+.ligne span:last-child{font-variant-numeric:tabular-nums}
+.legende{font-size:15px;color:var(--doux);margin-top:6px}
+@media(max-width:860px){.corps{grid-template-columns:1fr}}
+@media(max-width:600px){.ligne{grid-template-columns:1fr auto;gap:0 10px;margin-bottom:12px}.ligne .axe{grid-column:1/-1;grid-row:2;height:34px}.axe s{top:15px}.axe b{top:9px}}
+</style>
+<article class="large article" id="article" hidden></article>
+
+<style>
+.methode h2{font-size:clamp(32px,4.8vw,48px)}.methode h3{font-size:24px;margin:30px 0 8px}.methode p{max-width:68ch;margin-bottom:12px}
+</style>
+<section class="large article methode" id="p-methode" hidden>
+<h2>Comment ce site est fait</h2>
+<h3>Le choix des études</h3>
+<p>Du lundi au vendredi, un programme interroge PubMed, la base de la Bibliothèque nationale de médecine des États-Unis. Il note les nouveautés selon le type d'étude, l'effectif et la revue. Chaque jour a son trouble : autisme le lundi, TDAH le mardi, langage le mercredi, développement intellectuel le jeudi, tics et Tourette le vendredi. Si aucune étude n'est assez solide, rien ne paraît ce jour-là.</p>
+<p>Sont écartés : les études retirées, les protocoles sans résultat, les éditoriaux, les cas isolés et les études animales.</p>
+<h3>La rédaction</h3>
+<p>Claude, une intelligence artificielle d'Anthropic, lit le résumé anglais et rédige les deux versions. Un contrôle automatique bloque tout texte qui contient un chiffre absent du résumé, ou un vocabulaire jugé stigmatisant. Il ne détecte pas les erreurs d'interprétation.</p>
+<h3>La relecture</h3>
+<p>Les articles paraissent d'abord avec la mention « Non relu ». Quand un professionnel a vérifié le texte, la mention devient « Relu ». Les sujets sensibles, comme les médicaments ou le suicide, attendent cette relecture avant de paraître.</p>
+<h3>Ce que ce site ne fait pas</h3>
+<p>Le résumé d'une étude ne dit pas tout : ses limites réelles sont dans l'article complet, accessible par le lien de chaque fiche. Rien ici ne remplace un diagnostic, un bilan ou l'avis d'un professionnel. Ne changez jamais un traitement à partir d'un article.</p>
+<h3>Signaler une erreur, mentions légales</h3>
+<p>Éditeur du site : {{EDITEUR}}. Contact : {{CONTACT}}. Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie et ne mesure pas l'audience.</p>
+</section>
+
+<style>
+.bouton{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:99px;background:var(--encre);color:var(--fond);font-weight:700;text-decoration:none}
+.bouton.inactif{opacity:.6}
+.blanc{border:2px dashed var(--doux);border-radius:8px;padding:8px 12px;color:var(--doux);font:400 16px/1.4 Atkinson,Verdana,sans-serif}
+.tenu{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between;padding-block:30px}
+.qui{display:grid;grid-template-columns:220px minmax(0,1fr);gap:36px;align-items:center}
+.qui img,.portrait{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.portrait{display:grid;place-items:center;text-align:center;padding:24px}
+.qui.sans-photo{grid-template-columns:1fr}.logo{display:block;width:260px;max-width:100%;margin-top:14px;border-radius:8px}.role{font:600 22px/1.3 Gabarito,Verdana,sans-serif;margin-block:8px 14px}
+.qui p:not(.role){max-width:62ch}
+.cabinet .corps{grid-template-columns:minmax(0,1fr) 380px}
+.attente{background:var(--champ);color:light-dark(#2c0f45,#fff);padding:24px;border-radius:12px}.attente p{margin:12px 0}
+.attente .blanc,.attente .blanc{color:inherit;border-color:currentColor}
+.attente p:last-child{font-size:16px}
+@media(max-width:860px){.cabinet .corps{grid-template-columns:1fr}}
+@media(max-width:640px){.qui{grid-template-columns:1fr;gap:18px}.qui img,.portrait{width:170px}}
+</style>
+{{PRATICIEN}}
+</main>
+<style>
+.pied{background:light-dark(#2c0f45,#12051f);color:#f6efff;margin-top:50px;padding-block:32px;font-size:16px}
+.pied nav{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:16px}.pied a{min-height:44px;display:inline-flex;align-items:center}
+.pied p{max-width:75ch}
+</style>
+<footer class="pied"><div class="large"><p>Articles rédigés par une IA à partir de publications scientifiques. Ils informent et ne remplacent pas l'avis d'un professionnel de santé. Site indépendant, ni affilié à PubMed ni approuvé par la Bibliothèque nationale de médecine des États-Unis.</p>
+<nav aria-label="Pied de page"><a href="#methode">Comment ce site est fait</a><a href="feed.xml">Flux RSS</a><a href="https://www.ncbi.nlm.nih.gov/home/about/policies/">Conditions d'usage du NCBI</a></nav></div></footer>
+
+<script type="application/json" id="donnees">{{DONNEES}}</script>
+<script>
+{
+const {themes,articles}=JSON.parse(document.getElementById('donnees').textContent);
+const $=i=>document.getElementById(i);
+const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nomTheme=Object.fromEntries(themes.map(t=>[t.id,t.nom]));
+const fr=n=>String(n).replace('.',',').replace('-','−');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let mode='clair';try{mode=localStorage.getItem('mode')==='critique'?'critique':'clair'}catch{}
+const etat=a=>a.statut==='relu'?'<span class="etat relu">Relu</span>':'<span class="etat">Non relu</span>';
+const lien=a=>a.pmid?`https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(a.pmid)}/`:`https://doi.org/${encodeURI(a.doi)}`;
+const noms=a=>a.themes.map(t=>e(nomTheme[t]||t)).join(', ');
+const liste=x=>'<ul>'+(x||[]).map(l=>`<li>${e(l)}</li>`).join('')+'</ul>';
+
+function foret(f){
+  if(!f||!f.lignes||!f.lignes.length)return'';
+  const v=f.lignes.flatMap(l=>[l.bas,l.haut]).concat(f.nul),a=Math.min(...v),b=Math.max(...v),m=(b-a)*.06||.1,p=x=>((x-a+m)/(b-a+2*m)*100).toFixed(2);
+  return `<h3>Les effets en un coup d'œil</h3><div class="foret">`+f.lignes.map(l=>`<div class="ligne"><span>${e(l.nom)}</span><div class="axe" aria-hidden="true"><i style="left:${p(f.nul)}%"></i><s style="left:${p(l.bas)}%;width:${(p(l.haut)-p(l.bas)).toFixed(2)}%"></s><b style="left:${p(l.valeur)}%"></b></div><span>${fr(l.valeur)} [${fr(l.bas)} ; ${fr(l.haut)}]</span></div>`).join('')+`</div><p class="legende">${e(f.mesure)}, intervalle de confiance à 95 %. Trait vertical : pas de différence. ${e(f.lecture)}</p>`;
+}
+function voirListe(theme){
+  const q=norm($('recherche').value.trim()),r=$('relus').checked;
+  const l=articles.filter(a=>(!theme||a.themes.includes(theme))&&(!r||a.statut==='relu')&&(!q||norm(JSON.stringify([a.titre,a.clair,a.critique,a.titre_original,a.accroche_clair,a.revue])).includes(q)));
+  $('fiches').innerHTML=l.map(a=>`<article class="fiche"><div class="cote"><b>${noms(a)}</b>${e(a.type_etude)}<br>${e(a.revue)}, ${e(a.annee)}<br>${etat(a)}</div><div><h2><a href="#a-${e(a.id)}">${e(a.titre)}</a></h2><p class="acc">${e(mode==='clair'?a.accroche_clair:a.accroche_critique)}</p></div></article>`).join('')||`<p class="vide">Aucun article ne correspond. ${r?'Décochez « Seulement les articles relus » pour voir tous les articles.':'Essayez un autre mot ou une autre rubrique.'}</p>`;
+}
+function voirArticle(a){
+  const c=a.clair,k=a.critique;
+  $('article').innerHTML=`<a class="retour" href="#${e(a.themes[0])}">Tous les articles : ${e(nomTheme[a.themes[0]])}</a><h2>${e(a.titre)}</h2>
+  <p class="avis">${a.statut==='relu'?`<b>Relu${a.relu_le?' le '+e(a.relu_le.split('-').reverse().join('/')):''}.</b> Rédigé par une IA, vérifié par un professionnel.`:`<b>Non relu.</b> Rédigé par une IA (source lue : ${e(a.source_lue)}). Une erreur d'interprétation est possible.`}${a.note_relecteur?`<br><b>Note du relecteur :</b> ${e(a.note_relecteur)}`:''}</p>
+  <div class="corps ${mode}"><div class="txt">${mode==='clair'?`<h3>Ce que l'étude montre</h3><p>${e(c.resultat)}</p><h3>Concrètement</h3><p>${e(c.concretement)}</p><div class="prudence"><h3>À garder en tête</h3><p>${e(c.prudence)}</p></div>`
+  :`<h3>Question</h3><p>${e(k.question)}</p><h3>Méthode</h3><p>${e(k.methode)}</p><h3>Résultats</h3><p>${e(k.resultats)}</p>${foret(a.effets)}<h3>Points forts</h3>${liste(k.points_forts)}<h3>Limites</h3>${liste(k.limites)}<h3>Pour la pratique</h3><p>${e(k.pratique)}</p>`}</div>
+  <dl class="reperes"><dt>Type d'étude</dt><dd>${e(a.type_etude)}</dd><dt>Participants</dt><dd>${e(a.participants)}</dd><dt>Conflits d'intérêts</dt><dd>${e(a.conflits)}</dd><dt>Publication</dt><dd>${e(a.auteurs)} <i lang="en">${e(a.titre_original)}</i>. ${e(a.revue)}, ${e(a.annee)}.</dd><dt>Vérifier à la source</dt><dd><a href="${e(lien(a))}">${a.pmid?'Voir sur PubMed':'Lire l\'article'}</a></dd></dl></div>`;
+}
+function vue(haut){
+  const h=location.hash.slice(1),a=h.startsWith('a-')&&articles.find(x=>'a-'+x.id===h),t=themes.some(x=>x.id===h)?h:'';
+  $('article').hidden=!a;$('p-methode').hidden=h!=='methode';const moi=h==='cabinet'&&$('p-cabinet');if($('p-cabinet'))$('p-cabinet').hidden=!moi;$('liste').hidden=!!a||!!moi||h==='methode';
+  $('tete').classList.toggle('petit',!!h&&h!=='accueil');
+  $('themes').innerHTML=[{id:'accueil',nom:'Tout'},...themes].map(x=>`<a href="#${x.id}"${(x.id===t||(x.id==='accueil'&&!t&&!a&&!moi&&h!=='methode'))?' aria-current="page"':''}>${e(x.nom)}</a>`).join('');
+  document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mode));
+  a?voirArticle(a):voirListe(t);
+  if(haut)scrollTo(0,0);
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;try{localStorage.setItem('mode',mode)}catch{}vue()});
+$('recherche').oninput=$('relus').onchange=()=>vue();
+addEventListener('hashchange',()=>vue(true));vue();
+}
+</script>
+</body>
+</html>

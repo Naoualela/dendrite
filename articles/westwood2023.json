@@ -1,0 +1,70 @@
+{
+  "id": "westwood2023",
+  "pmid": "",
+  "doi": "10.1038/s41380-023-02000-7",
+  "themes": [
+    "tdah"
+  ],
+  "titre_original": "Computerized cognitive training in attention-deficit/hyperactivity disorder (ADHD): a meta-analysis of randomized controlled trials with blinded and objective outcomes",
+  "auteurs": "Westwood SJ, Parlatini V, Rubia K, et al.",
+  "revue": "Molecular Psychiatry",
+  "annee": "2023",
+  "type_etude": "Méta-analyse d'essais randomisés",
+  "participants": "2 234 personnes avec TDAH, 36 essais",
+  "titre": "TDAH : l'entraînement cérébral sur écran muscle la mémoire de travail, pas le quotidien",
+  "accroche_clair": "Les logiciels d'entraînement cognitif font progresser aux exercices de mémoire. Ils changent très peu les symptômes du TDAH.",
+  "accroche_critique": "Avec des évaluateurs probablement en aveugle, l'effet sur les symptômes totaux est de 0,12, non significatif. La mémoire de travail progresse (0,38 à 0,49).",
+  "clair": {
+    "resultat": "Après un entraînement sur ordinateur, les personnes avec un TDAH réussissent mieux des tâches de mémoire de travail. Mais quand les symptômes sont jugés par quelqu'un qui ne sait pas qui a suivi l'entraînement, la différence est presque nulle.",
+    "concretement": "Ces programmes ne remplacent pas les prises en charge reconnues du TDAH. Un meilleur score au jeu ne veut pas dire plus de facilité en classe ou au travail.",
+    "prudence": "Une petite amélioration de l'attention existe juste après l'entraînement. Peu d'essais ont vérifié si elle dure."
+  },
+  "critique": {
+    "question": "L'entraînement cognitif informatisé améliore-t-il les symptômes, la cognition et les apprentissages dans le TDAH, avec des mesures en aveugle ou objectives ?",
+    "methode": "Recherche jusqu'en janvier 2022, protocole PROSPERO, 36 essais randomisés dont 17 sur l'entraînement de la mémoire de travail. Résultats séparés selon l'aveugle probable de l'évaluateur.",
+    "resultats": "Symptômes totaux : 0,12, non significatif. Inattention : 0,17 en aveugle probable, contre 0,40 dans le cadre de l'intervention. Mémoire de travail verbale : 0,38. Visuospatiale : 0,49.",
+    "points_forts": [
+      "Priorité aux mesures en aveugle et objectives",
+      "Distingue transfert proche et transfert clinique"
+    ],
+    "limites": [
+      "Risque de biais modéré à élevé dans la plupart des essais",
+      "Abandons fréquents, peu de suivi à long terme",
+      "Peu de données chez l'adulte et l'enfant d'âge préscolaire",
+      "Recherche arrêtée en 2022 : à actualiser"
+    ],
+    "pratique": "Ne pas présenter l'entraînement informatisé comme un traitement des symptômes. Un gain à une épreuve de mémoire de travail proche des exercices reflète surtout un transfert proche."
+  },
+  "conflits": "Plusieurs auteurs déclarent des liens avec l'industrie (dont Takeda, Medice, QBTech). Les deux premiers auteurs n'en déclarent aucun.",
+  "effets": {
+    "mesure": "Différence moyenne standardisée",
+    "nul": 0,
+    "lecture": "À droite de zéro : avantage pour l'entraînement.",
+    "lignes": [
+      {
+        "nom": "Symptômes totaux, en aveugle",
+        "valeur": 0.12,
+        "bas": -0.01,
+        "haut": 0.25
+      },
+      {
+        "nom": "Mémoire de travail verbale",
+        "valeur": 0.38,
+        "bas": 0.24,
+        "haut": 0.53
+      },
+      {
+        "nom": "Mémoire visuospatiale",
+        "valeur": 0.49,
+        "bas": 0.31,
+        "haut": 0.67
+      }
+    ]
+  },
+  "statut": "non_relu",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2026-12-30",
+  "source_lue": "article en accès libre, lecture automatique partielle",
+  "ordre": 1
+}

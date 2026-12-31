@@ -1,0 +1,86 @@
+{
+  "nom": "Dendrite",
+  "slogan": "La recherche sur les troubles du neurodéveloppement, lue deux fois",
+  "description": "Chaque étude est résumée en langage clair pour les familles et les personnes concernées, puis relue de façon critique pour les professionnels.",
+  "adresse_du_site": "https://VOTRE-COMPTE.github.io/VOTRE-DEPOT/",
+  "editeur": "Naoual El Annas",
+  "contact": "naoual.elannas.neuropsy@gmail.com",
+  "praticien": {
+    "afficher": true,
+    "nom": "Naoual El Annas",
+    "titre": "Psychologue spécialisée en neuropsychologie, formée aux TCCE (enfants et adolescents)",
+    "photo": "",
+    "presentation": "Je suis psychologue, spécialisée en neuropsychologie de l'enfant. À Grenoble, je reçois des enfants et des adolescents pour des bilans neuropsychologiques, et je propose des séances de psychoéducation sur l'autisme et le TDAH. Je travaille en lien avec les familles, les médecins et les professionnels paramédicaux.\nJ'ai créé Dendrite pour rendre la recherche sur le neurodéveloppement accessible aux familles, sans perdre le regard critique dont les professionnels ont besoin.\nCe site est personnel. Il ne représente aucune institution.",
+    "parcours": [
+      "Master de neuropsychologie de l'enfant, Université Grenoble Alpes, 2021-2023, mention bien",
+      "Licence de psychologie, Université Grenoble Alpes, 2018-2021, mention très bien",
+      "Exercice libéral au Cab'Hoche, Grenoble, depuis septembre 2026",
+      "Exercice libéral à Grenoble, Cabinet Pluriel, 2024-2025 : bilans d'enfants orientés par la PCO",
+      "Formation aux thérapies cognitives, comportementales et émotionnelles (TCCE), enfants et adolescents, A. Crétin",
+      "Formation « Enfant prématuré : aspects cognitifs, émotionnels et comportementaux », G. Maigret",
+      "Formation « Comportements défis dans les maladies rares », Centre hospitalier Le Vinatier",
+      "Certificats de cours en ligne de l'Université de Genève, 2020 : développement psychologique de l'enfant, diagnostic des troubles du spectre de l'autisme",
+      "Attestation de suivi avec succès, Université de Liège : « Psychologue et orthophoniste : l'EBP au service du patient » (pratique fondée sur les preuves)"
+    ],
+    "pour_qui": "Enfants et adolescents de moins de 18 ans.",
+    "accompagnements": [
+      "Bilan neuropsychologique dans le parcours PCO (plateforme de coordination et d'orientation) : je suis conventionnée",
+      "Bilan neuropsychologique hors parcours PCO, à la demande des familles",
+      "Psychoéducation TSA et TDAH, en séances ponctuelles"
+    ],
+    "langues": "Français, arabe et amazigh (berbère) couramment. Anglais, niveau intermédiaire.",
+    "lieu": "Cab'Hoche, cabinet pluridisciplinaire\n5 rue du 4e Régiment du Génie, 38100 Grenoble",
+    "logo_cabinet": "logo-cabhoche.png",
+    "tarifs": "",
+    "numero_professionnel": "",
+    "reseau": "https://www.linkedin.com/in/naoual-el-annas"
+  },
+  "liste_attente": {
+    "ouverte": true,
+    "lien": "https://perfactive.fr/list/naoual-el-annas-bouzekri",
+    "delai": "Comptez en moyenne 4 à 5 mois avant un premier rendez-vous.",
+    "consigne": "L'inscription se fait sur Perfactive : vous choisissez un motif, puis indiquez vos coordonnées et vos disponibilités. Si l'attente se prolonge, un e-mail vous demande tous les trois mois si vous souhaitez rester inscrit."
+  },
+  "modele_claude": "claude-sonnet-5-6",
+  "calendrier": {
+    "lundi": "tsa",
+    "mardi": "tdah",
+    "mercredi": "langage",
+    "jeudi": "tdi",
+    "vendredi": "tics",
+    "samedi": "",
+    "dimanche": ""
+  },
+  "jours_a_explorer": 30,
+  "note_minimale": 6,
+  "retenir_les_sujets_sensibles": true,
+  "mots_sensibles": ["suicid", "self-harm", "self-injur", "medication", "pharmacolog", "methylphenidate", "amphetamine", "atomoxetine", "antipsychotic", "risperidone", "aripiprazole", "leucovorin", "acetaminophen", "paracetamol", "vaccin", "cannabi", "stem cell", "mortality", "abuse", "maltreatment"],
+  "revues_de_reference": ["J Child Psychol Psychiatry", "J Am Acad Child Adolesc Psychiatry", "Lancet Psychiatry", "Lancet Child Adolesc Health", "JAMA Psychiatry", "JAMA Pediatr", "JAMA Netw Open", "Am J Psychiatry", "World Psychiatry", "Nat Hum Behav", "Mol Psychiatry", "Biol Psychiatry", "Psychol Med", "Cochrane Database Syst Rev", "Autism", "Autism Res", "Mol Autism", "J Autism Dev Disord", "J Atten Disord", "Eur Child Adolesc Psychiatry", "Dev Med Child Neurol", "J Intellect Disabil Res", "J Speech Lang Hear Res", "Int J Lang Commun Disord", "Mov Disord", "Child Dev", "Pediatrics", "Neurosci Biobehav Rev", "BMJ", "Nature"],
+  "themes": [
+    {
+      "id": "tsa", "nom": "Autisme", "sigle": "TSA",
+      "requete": "(\"Autism Spectrum Disorder\"[mh] OR autis*[ti])",
+      "titre_doit_contenir": "autis|asperger"
+    },
+    {
+      "id": "tdah", "nom": "TDAH", "sigle": "TDAH",
+      "requete": "(\"Attention Deficit Disorder with Hyperactivity\"[mh] OR ADHD[ti] OR \"attention deficit\"[ti])",
+      "titre_doit_contenir": "adhd|attention.deficit"
+    },
+    {
+      "id": "tdi", "nom": "Développement intellectuel", "sigle": "TDI",
+      "requete": "(\"Intellectual Disability\"[mh] OR \"intellectual disability\"[ti] OR \"intellectual disabilities\"[ti] OR \"intellectual developmental disorder\"[ti])",
+      "titre_doit_contenir": "intellectual"
+    },
+    {
+      "id": "langage", "nom": "Langage", "sigle": "TDL",
+      "requete": "(\"Language Development Disorders\"[mh] OR \"developmental language disorder\"[ti] OR \"specific language impairment\"[ti] OR \"language disorder\"[ti])",
+      "titre_doit_contenir": "language (disorder|impairment|delay)"
+    },
+    {
+      "id": "tics", "nom": "Tics et Tourette", "sigle": "Tics",
+      "requete": "(\"Tic Disorders\"[mh] OR tourette*[ti] OR \"tic disorder\"[ti] OR \"tic disorders\"[ti])",
+      "titre_doit_contenir": "\\btics?\\b|tourette"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "lye2025",
+  "pmid": "",
+  "doi": "10.1192/bjo.2025.10871",
+  "themes": [
+    "tdi"
+  ],
+  "titre_original": "Behaviours that challenge in children with intellectual disability: systematic review and meta-analysis of pharmacological and non-pharmacological interventions",
+  "auteurs": "Lye V, Hassiotis A, Timmerman A, et al.",
+  "revue": "BJPsych Open",
+  "annee": "2025",
+  "type_etude": "Méta-analyse d'essais randomisés",
+  "participants": "1 443 enfants avec TDI, 18 essais selon le résumé",
+  "titre": "Comportements-défis et TDI : un petit effet des approches psychosociales, aucun effet démontré des médicaments",
+  "accroche_clair": "Chez les enfants avec un trouble du développement intellectuel, les accompagnements sans médicament réduisent un peu les comportements difficiles.",
+  "accroche_critique": "Non pharmacologique : g = −0,20. Pharmacologique : 0,03, non significatif. L'effet global est à la limite, et il dépend de l'échelle utilisée.",
+  "clair": {
+    "resultat": "Les accompagnements psychologiques et éducatifs font légèrement baisser les comportements difficiles. Pour les médicaments testés dans ces essais, la synthèse ne trouve pas d'effet.",
+    "concretement": "Les auteurs recommandent de commencer par les approches sans médicament, par exemple le soutien aux parents ou le travail sur le comportement.",
+    "prudence": "Ne modifiez ni n'arrêtez jamais un traitement à partir de ce résumé : parlez-en au médecin. L'effet moyen est petit, et des approches très différentes ont été mélangées."
+  },
+  "critique": {
+    "question": "Quelle est l'efficacité des interventions actuelles sur les comportements-défis des enfants avec TDI ?",
+    "methode": "Protocole enregistré sur PROSPERO, risque de biais coté avec RoB 2 (3 études à faible risque, 17 avec quelques réserves), modèle à effets aléatoires.",
+    "resultats": "Interventions non pharmacologiques : g = −0,20. Pharmacologiques : 0,03. Ensemble : −0,12, non significatif. Effet significatif avec la CBCL (−0,18), pas avec l'ABC (0,04).",
+    "points_forts": [
+      "Essais randomisés uniquement",
+      "Protocole préenregistré",
+      "Les deux familles d'interventions analysées séparément"
+    ],
+    "limites": [
+      "Décompte des études incohérent : 18 dans le résumé, 20 dans le texte",
+      "Absence d'effet démontré n'est pas preuve d'inefficacité : essais médicamenteux petits, souvent sans calcul de puissance",
+      "Interventions hétérogènes regroupées, peu de suivi à long terme",
+      "Résultat dépendant de l'échelle de mesure"
+    ],
+    "pratique": "Conforte les approches psychosociales en première intention. L'ampleur de l'effet invite à individualiser à partir d'une analyse fonctionnelle, sans promettre un changement majeur."
+  },
+  "conflits": "Une autrice est membre du comité éditorial de la revue et n'a pas participé à la décision. Pas de financement spécifique.",
+  "effets": {
+    "mesure": "g de Hedges",
+    "nul": 0,
+    "lecture": "À gauche de zéro : moins de comportements-défis avec l'intervention.",
+    "lignes": [
+      {
+        "nom": "Non pharmacologique",
+        "valeur": -0.2,
+        "bas": -0.35,
+        "haut": -0.05
+      },
+      {
+        "nom": "Pharmacologique",
+        "valeur": 0.03,
+        "bas": -0.17,
+        "haut": 0.24
+      },
+      {
+        "nom": "Ensemble",
+        "valeur": -0.12,
+        "bas": -0.24,
+        "haut": 0
+      }
+    ]
+  },
+  "statut": "en_attente",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2026-12-30",
+  "source_lue": "article en accès libre, lecture automatique partielle",
+  "ordre": 2
+}

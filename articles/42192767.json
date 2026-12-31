@@ -1,0 +1,46 @@
+{
+  "id": "42192767",
+  "pmid": "42192767",
+  "doi": "10.3390/brainsci16050453",
+  "themes": [
+    "tics"
+  ],
+  "titre_original": "Digital-Supported Delivery of Behavioural Therapy for Patients with Tic Disorders: A Narrative Review",
+  "auteurs": "Saramak K, Dunalska A, Śmiłowska K, et al.",
+  "revue": "Brain Sciences",
+  "annee": "2026",
+  "type_etude": "Revue narrative",
+  "participants": "16 études originales, dont 11 essais randomisés",
+  "titre": "Tics : la thérapie comportementale par vidéo semble tenir la comparaison avec le cabinet",
+  "accroche_clair": "Suivre une thérapie des tics par écran interposé réduit les tics dans des proportions proches des séances en face-à-face. Les études restent petites.",
+  "accroche_critique": "En visioconférence, baisses au YGTSS proches du présentiel, sur de petits effectifs. Pour les programmes en ligne, les résultats face à la psychoéducation divergent.",
+  "clair": {
+    "resultat": "Il existe des thérapies qui apprennent à repérer et à contrôler les tics. Plusieurs études les ont proposées par visioconférence, sur internet ou avec une application. Dans l'ensemble, les tics diminuent, et la visioconférence fait à peu près aussi bien que les séances sur place.",
+    "concretement": "Quand aucun thérapeute formé n'exerce près de chez soi, une prise en charge à distance est une option à discuter avec le professionnel qui suit la personne.",
+    "prudence": "Beaucoup de ces études comptent peu de participants, et le suivi est souvent court. On a moins de données chez l'adulte."
+  },
+  "critique": {
+    "question": "Que sait-on de l'efficacité et de la faisabilité de la thérapie comportementale des tics délivrée par des moyens numériques ?",
+    "methode": "Revue narrative selon SANRA, trois bases interrogées jusqu'en mars 2026. Pas d'évaluation formelle du risque de biais ni de synthèse quantitative.",
+    "resultats": "Visioconférence : 11,4 points de baisse au YGTSS contre 12,05 en présentiel chez 40 enfants (Prato, 2022). En ligne : 4,5 contre 1,6 pour la psychoéducation chez 224 participants (ORBIT, 2021), mais 6,08 contre 5,29 sans différence significative dans un essai de 221 participants (Andrén, 2022).",
+    "points_forts": [
+      "Couvre visioconférence, internet et application",
+      "Rapporte aussi les essais non concluants"
+    ],
+    "limites": [
+      "Une revue narrative n'est pas une revue systématique : sélection et pondération des études peu contrôlables",
+      "Absence de différence significative ne veut pas dire équivalence",
+      "Traitements médicamenteux associés fréquents, aveugle limité",
+      "Aucune comparaison directe entre CBIT, ERP et HRT en version numérique"
+    ],
+    "pratique": "La visioconférence est une alternative raisonnable quand l'accès est limité. Pour les programmes en autonomie guidée, l'ampleur du bénéfice propre reste incertaine."
+  },
+  "conflits": "Aucun conflit déclaré, aucun financement externe.",
+  "effets": null,
+  "statut": "non_relu",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2026-12-30",
+  "source_lue": "article en accès libre, lecture automatique partielle",
+  "ordre": 3
+}
