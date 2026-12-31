@@ -10,31 +10,32 @@
   "revue": "BJPsych Open",
   "annee": "2025",
   "type_etude": "Méta-analyse d'essais randomisés",
-  "participants": "1 443 enfants avec TDI, 18 essais selon le résumé",
-  "titre": "Comportements-défis et TDI : un petit effet des approches psychosociales, aucun effet démontré des médicaments",
-  "accroche_clair": "Chez les enfants avec un trouble du développement intellectuel, les accompagnements sans médicament réduisent un peu les comportements difficiles.",
-  "accroche_critique": "Non pharmacologique : g = −0,20. Pharmacologique : 0,03, non significatif. L'effet global est à la limite, et il dépend de l'échelle utilisée.",
+  "participants": "1 443 enfants, âge moyen de 8 ans, 18 essais selon le résumé",
+  "titre": "Comportements-défis et TDI : un petit bénéfice des approches sans médicament",
+  "accroche_clair": "Chez les enfants avec un trouble du développement intellectuel, les accompagnements sans médicament, surtout les programmes pour les parents, réduisent un peu les comportements difficiles.",
+  "accroche_critique": "Non pharmacologique : g = −0,20. Pharmacologique : 0,03, non significatif, mais sur des molécules surtout expérimentales. Les traitements courants n'ont pas été évalués ici.",
   "clair": {
-    "resultat": "Les accompagnements psychologiques et éducatifs font légèrement baisser les comportements difficiles. Pour les médicaments testés dans ces essais, la synthèse ne trouve pas d'effet.",
-    "concretement": "Les auteurs recommandent de commencer par les approches sans médicament, par exemple le soutien aux parents ou le travail sur le comportement.",
-    "prudence": "Ne modifiez ni n'arrêtez jamais un traitement à partir de ce résumé : parlez-en au médecin. L'effet moyen est petit, et des approches très différentes ont été mélangées."
+    "resultat": "Les accompagnements sans médicament font légèrement baisser les comportements difficiles. Il s'agit surtout de programmes qui aident les parents à comprendre ces comportements et à y répondre. Les substances testées dans ces essais, elles, n'ont pas montré d'effet.",
+    "concretement": "Les auteurs recommandent de commencer par les approches sans médicament. L'accompagnement des parents y tient une place centrale.",
+    "prudence": "Les substances étudiées étaient surtout expérimentales, comme des hormones ou du cannabidiol. L'étude ne dit donc rien des médicaments prescrits habituellement. Ne modifiez jamais un traitement sans en parler au médecin."
   },
   "critique": {
     "question": "Quelle est l'efficacité des interventions actuelles sur les comportements-défis des enfants avec TDI ?",
-    "methode": "Protocole enregistré sur PROSPERO, risque de biais coté avec RoB 2 (3 études à faible risque, 17 avec quelques réserves), modèle à effets aléatoires.",
-    "resultats": "Interventions non pharmacologiques : g = −0,20. Pharmacologiques : 0,03. Ensemble : −0,12, non significatif. Effet significatif avec la CBCL (−0,18), pas avec l'ABC (0,04).",
+    "methode": "Essais randomisés, protocole enregistré sur PROSPERO, risque de biais coté avec RoB 2 (3 études à faible risque, 17 avec quelques réserves), modèle à effets aléatoires. Onze études non pharmacologiques (neuf psychosociales, deux régimes) et neuf pharmacologiques.",
+    "resultats": "Interventions non pharmacologiques : g = −0,20. Pharmacologiques : 0,03, non significatif. Ensemble : −0,12, non significatif (p = 0,053). Effet significatif avec la CBCL (−0,18), pas avec l'ABC (0,04).",
     "points_forts": [
       "Essais randomisés uniquement",
       "Protocole préenregistré",
       "Les deux familles d'interventions analysées séparément"
     ],
     "limites": [
-      "Décompte des études incohérent : 18 dans le résumé, 20 dans le texte",
-      "Absence d'effet démontré n'est pas preuve d'inefficacité : essais médicamenteux petits, souvent sans calcul de puissance",
-      "Interventions hétérogènes regroupées, peu de suivi à long terme",
-      "Résultat dépendant de l'échelle de mesure"
+      "Les substances testées sont des hormones (dont l'ocytocine), des cannabinoïdes, le mavoglurant, l'arbaclofène, la lévodopa ou l'évérolimus : aucune conclusion possible sur les antipsychotiques ou le méthylphénidate",
+      "Décompte des études incohérent : 18 dans le résumé, 20 dans le texte, 14 à 16 dans la méta-analyse",
+      "Quatre des neuf essais pharmacologiques sans calcul de puissance : une absence d'effet démontré n'est pas une preuve d'inefficacité",
+      "Programmes parentaux, TCC et régimes regroupés dans une même moyenne",
+      "Huit études sur 20 portent sur des syndromes génétiques, peu de suivi à long terme"
     ],
-    "pratique": "Conforte les approches psychosociales en première intention. L'ampleur de l'effet invite à individualiser à partir d'une analyse fonctionnelle, sans promettre un changement majeur."
+    "pratique": "Conforte la guidance parentale et les approches psychosociales en première intention. L'effet moyen est petit : individualiser à partir d'une analyse fonctionnelle, sans promettre un changement majeur. Ne pas citer cette étude contre un traitement établi."
   },
   "conflits": "Une autrice est membre du comité éditorial de la revue et n'a pas participé à la décision. Pas de financement spécifique.",
   "effets": {
@@ -49,7 +50,7 @@
         "haut": -0.05
       },
       {
-        "nom": "Pharmacologique",
+        "nom": "Pharmacologique (surtout expérimental)",
         "valeur": 0.03,
         "bas": -0.17,
         "haut": 0.24
