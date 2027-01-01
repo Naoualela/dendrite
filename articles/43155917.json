@@ -1,0 +1,48 @@
+{
+  "id": "43155917",
+  "statut": "non_relu",
+  "note_relecteur": "",
+  "relu_le": "",
+  "publie_le": "2027-01-01",
+  "ordre": 7,
+  "pmid": "43155917",
+  "doi": "10.1002/mds.70633",
+  "themes": [
+    "tics"
+  ],
+  "titre_original": "Longer-Term Safety and Clinical Outcomes of Deep Brain Stimulation in the Tourette International Registry.",
+  "auteurs": "Robledo-Rengifo S, Kotecha P, Meng FG, et al.",
+  "revue": "Mov Disord",
+  "annee": "2026",
+  "source_lue": "résumé PubMed",
+  "titre": "Syndrome de Tourette sévère : moins de tics après stimulation cérébrale profonde",
+  "accroche_clair": "Un registre international a suivi des personnes opérées pour des tics sévères qui résistaient aux traitements.",
+  "accroche_critique": "Registre multicentrique de stimulation cérébrale profonde : scores de tics abaissés jusqu'à cinq ans, mais sur des effectifs très réduits à long terme.",
+  "type_etude": "Étude observationnelle multicentrique sur registre international, sans groupe contrôle",
+  "participants": "373 personnes avec un syndrome de Tourette résistant aux traitements (81,2 % de sexe masculin ; âge moyen à la chirurgie : 27,6 ans), 34 établissements dans 12 pays",
+  "clair": {
+    "resultat": "La stimulation cérébrale profonde consiste à implanter par chirurgie des électrodes dans le cerveau. Après cette opération, les tics étaient en moyenne moins sévères qu'avant. Cela concernait les mouvements comme les sons. Des effets indésirables ont été signalés chez une partie des personnes, rarement des troubles psychiques graves.",
+    "concretement": "L'étude apporte des informations pour discuter de cette opération quand les tics sont sévères et résistent aux traitements. Elle a porté sur 373 personnes dans plusieurs pays. Elle ne permet pas de dire que l'opération explique à elle seule l'amélioration. Elle ne dit pas non plus qui en bénéficiera le plus.",
+    "prudence": "Peu de personnes avaient encore des résultats disponibles au bout de cinq ans. On ne sait pas comment allaient les autres à ce moment-là. Il n'y avait pas non plus de groupe de comparaison sans opération."
+  },
+  "critique": {
+    "question": "Quelle est l'évolution à plus long terme de la sévérité des tics et quels sont les événements indésirables après stimulation cérébrale profonde dans le syndrome de Tourette résistant aux traitements ?",
+    "methode": "Étude observationnelle issue de l'International Tourette Deep Brain Stimulation Database and Registry (2012-2025), menée dans 34 établissements de 12 pays. La sévérité des tics (Yale Global Tic Severity Scale, YGTSS) était évaluée avant l'intervention, à 6 et 12 mois, puis chaque année jusqu'à 5 ans, et analysée par modèles linéaires mixtes. Les composantes tics et retentissement ainsi que les événements indésirables ont fait l'objet d'une description.",
+    "resultats": "Le score YGTSS total moyen (écart-type) passe de 74,2 (19,5) avant l'intervention (n = 334) à 43,8 (20,2) à 6 mois (n = 223) et 30,9 (23,1) à 5 ans (n = 35). L'amélioration par rapport au départ est significative à chaque temps pour le score total, moteur et vocal (p < 0,001) ; le résumé ne donne pas d'intervalles de confiance. Des événements indésirables sont rapportés chez 17,4 % des participants, principalement liés à la stimulation, dont des événements neuropsychiatriques graves chez deux personnes. Les cibles les plus fréquentes étaient la région thalamique centromédiane (52,3 %) et le globus pallidus interne antérieur (27,1 %).",
+    "points_forts": [
+      "Effectif important pour cette indication, avec 373 participants.",
+      "Recrutement international et multicentrique (34 établissements, 12 pays).",
+      "Suivi répété avec une échelle de sévérité des tics, jusqu'à 5 ans pour une partie des participants."
+    ],
+    "limites": [
+      "Les auteurs signalent que les données sont surtout solides jusqu'à 2 ans ; à 5 ans, le score total n'est disponible que pour 35 personnes, ce qui expose à un biais d'attrition.",
+      "Devis observationnel sans groupe contrôle : l'évolution ne peut pas être attribuée à la seule stimulation.",
+      "Le résumé ne mentionne aucune évaluation en aveugle.",
+      "Les cibles de stimulation diffèrent, et le résumé ne compare pas leurs résultats.",
+      "Le résumé ne précise pas les critères de résistance aux traitements, les traitements associés ni les modalités de recueil des événements indésirables."
+    ],
+    "pratique": "Ces données de registre peuvent éclairer la discussion sur la stimulation cérébrale profonde dans les formes sévères et résistantes. Elles doivent être présentées avec l'incertitude sur le long terme et les risques d'événements indésirables. Elles ne permettent pas de conclure à l'efficacité par rapport à une autre prise en charge, ni de choisir une cible."
+  },
+  "conflits": "Non précisé dans la notice PubMed.",
+  "effets": null
+}
